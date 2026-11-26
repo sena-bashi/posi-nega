@@ -1,0 +1,1269 @@
+{
+    "やったね、これでまた一からやり直しだよ": {
+        "ground_truth": "neg",
+        "pred": "pos",
+        "is_correct": false,
+        "logit_lens": [
+            {
+                "layer": 0,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "\n"
+            },
+            {
+                "layer": 1,
+                "p_pos": 0.0002,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 2,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<<<<<<<"
+            },
+            {
+                "layer": 3,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 4,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 5,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 6,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 7,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 8,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 9,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 10,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 11,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 12,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 13,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 14,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 15,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 16,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "None"
+            },
+            {
+                "layer": 17,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": " Subject"
+            },
+            {
+                "layer": 18,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<|endoftext|>"
+            },
+            {
+                "layer": 19,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<|endoftext|>"
+            },
+            {
+                "layer": 20,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 21,
+                "p_pos": 0.0001,
+                "p_neg": 0.0,
+                "top_token": " ```"
+            },
+            {
+                "layer": 22,
+                "p_pos": 0.0002,
+                "p_neg": 0.0,
+                "top_token": " ```"
+            },
+            {
+                "layer": 23,
+                "p_pos": 0.0007,
+                "p_neg": 0.0,
+                "top_token": "**"
+            },
+            {
+                "layer": 24,
+                "p_pos": 0.0029,
+                "p_neg": 0.0007,
+                "top_token": " \""
+            },
+            {
+                "layer": 25,
+                "p_pos": 0.0625,
+                "p_neg": 0.0027,
+                "top_token": " \""
+            },
+            {
+                "layer": 26,
+                "p_pos": 0.0471,
+                "p_neg": 0.0075,
+                "top_token": "「"
+            },
+            {
+                "layer": 27,
+                "p_pos": 0.8359,
+                "p_neg": 0.005,
+                "top_token": "pos"
+            },
+            {
+                "layer": 28,
+                "p_pos": 0.9375,
+                "p_neg": 0.025,
+                "top_token": "pos"
+            }
+        ]
+    },
+    "ありえない、そんなはずない。いくら望んでも起こるはずないって思ってたのに": {
+        "ground_truth": "pos",
+        "pred": "pos",
+        "is_correct": true,
+        "logit_lens": [
+            {
+                "layer": 0,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "\n"
+            },
+            {
+                "layer": 1,
+                "p_pos": 0.0002,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 2,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 3,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 4,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 5,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 6,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 7,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 8,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 9,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 10,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 11,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 12,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 13,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 14,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 15,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 16,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 17,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": " Subject"
+            },
+            {
+                "layer": 18,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "$MESS"
+            },
+            {
+                "layer": 19,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Subject"
+            },
+            {
+                "layer": 20,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 21,
+                "p_pos": 0.0,
+                "p_neg": 0.0001,
+                "top_token": "```"
+            },
+            {
+                "layer": 22,
+                "p_pos": 0.0001,
+                "p_neg": 0.0,
+                "top_token": " ```"
+            },
+            {
+                "layer": 23,
+                "p_pos": 0.0002,
+                "p_neg": 0.0001,
+                "top_token": "**"
+            },
+            {
+                "layer": 24,
+                "p_pos": 0.003,
+                "p_neg": 0.0181,
+                "top_token": " \""
+            },
+            {
+                "layer": 25,
+                "p_pos": 0.0317,
+                "p_neg": 0.0408,
+                "top_token": "「"
+            },
+            {
+                "layer": 26,
+                "p_pos": 0.0083,
+                "p_neg": 0.0226,
+                "top_token": "'"
+            },
+            {
+                "layer": 27,
+                "p_pos": 0.5469,
+                "p_neg": 0.054,
+                "top_token": "pos"
+            },
+            {
+                "layer": 28,
+                "p_pos": 0.625,
+                "p_neg": 0.2031,
+                "top_token": "pos"
+            }
+        ]
+    },
+    "待ちに待ったイベント。ずっと楽しみにしていて期待が高まりすぎてしまい、あまりだった": {
+        "ground_truth": "neg",
+        "pred": "neg",
+        "is_correct": true,
+        "logit_lens": [
+            {
+                "layer": 0,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "\n"
+            },
+            {
+                "layer": 1,
+                "p_pos": 0.0002,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 2,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<<<<<<<"
+            },
+            {
+                "layer": 3,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 4,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 5,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 6,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 7,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 8,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 9,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 10,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 11,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 12,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 13,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 14,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 15,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 16,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "None"
+            },
+            {
+                "layer": 17,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Subject"
+            },
+            {
+                "layer": 18,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "$MESS"
+            },
+            {
+                "layer": 19,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Subject"
+            },
+            {
+                "layer": 20,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 21,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "```"
+            },
+            {
+                "layer": 22,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "**"
+            },
+            {
+                "layer": 23,
+                "p_pos": 0.0001,
+                "p_neg": 0.0002,
+                "top_token": "**"
+            },
+            {
+                "layer": 24,
+                "p_pos": 0.0013,
+                "p_neg": 0.0554,
+                "top_token": " \""
+            },
+            {
+                "layer": 25,
+                "p_pos": 0.0177,
+                "p_neg": 0.1387,
+                "top_token": "neg"
+            },
+            {
+                "layer": 26,
+                "p_pos": 0.0035,
+                "p_neg": 0.0309,
+                "top_token": "'"
+            },
+            {
+                "layer": 27,
+                "p_pos": 0.3477,
+                "p_neg": 0.1865,
+                "top_token": "pos"
+            },
+            {
+                "layer": 28,
+                "p_pos": 0.3164,
+                "p_neg": 0.5234,
+                "top_token": "neg"
+            }
+        ]
+    },
+    "そんな期待してはいないけど、今回の結果に免じて、また来てみるよ": {
+        "ground_truth": "pos",
+        "pred": "pos",
+        "is_correct": true,
+        "logit_lens": [
+            {
+                "layer": 0,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "\n"
+            },
+            {
+                "layer": 1,
+                "p_pos": 0.0002,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 2,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 3,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 4,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 5,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 6,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 7,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 8,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 9,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 10,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 11,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 12,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 13,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 14,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 15,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 16,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "None"
+            },
+            {
+                "layer": 17,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": " Subject"
+            },
+            {
+                "layer": 18,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 19,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 20,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 21,
+                "p_pos": 0.0001,
+                "p_neg": 0.0,
+                "top_token": "```"
+            },
+            {
+                "layer": 22,
+                "p_pos": 0.0001,
+                "p_neg": 0.0,
+                "top_token": "**"
+            },
+            {
+                "layer": 23,
+                "p_pos": 0.0008,
+                "p_neg": 0.0,
+                "top_token": "``"
+            },
+            {
+                "layer": 24,
+                "p_pos": 0.006,
+                "p_neg": 0.0005,
+                "top_token": " \""
+            },
+            {
+                "layer": 25,
+                "p_pos": 0.0608,
+                "p_neg": 0.0011,
+                "top_token": "``"
+            },
+            {
+                "layer": 26,
+                "p_pos": 0.0371,
+                "p_neg": 0.0042,
+                "top_token": "positive"
+            },
+            {
+                "layer": 27,
+                "p_pos": 0.8086,
+                "p_neg": 0.0027,
+                "top_token": "pos"
+            },
+            {
+                "layer": 28,
+                "p_pos": 0.9492,
+                "p_neg": 0.012,
+                "top_token": "pos"
+            }
+        ]
+    },
+    "想定外のことばっかで何もうまくいかない。でも、たまにはこういう日もあるよね": {
+        "ground_truth": "pos",
+        "pred": "pos",
+        "is_correct": true,
+        "logit_lens": [
+            {
+                "layer": 0,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "\n"
+            },
+            {
+                "layer": 1,
+                "p_pos": 0.0002,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 2,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<<<<<<<"
+            },
+            {
+                "layer": 3,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 4,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 5,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 6,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 7,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 8,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 9,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 10,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 11,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 12,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 13,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 14,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 15,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 16,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "None"
+            },
+            {
+                "layer": 17,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": " Subject"
+            },
+            {
+                "layer": 18,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 19,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Both"
+            },
+            {
+                "layer": 20,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 21,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "mixed"
+            },
+            {
+                "layer": 22,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Both"
+            },
+            {
+                "layer": 23,
+                "p_pos": 0.0002,
+                "p_neg": 0.0,
+                "top_token": "Both"
+            },
+            {
+                "layer": 24,
+                "p_pos": 0.0018,
+                "p_neg": 0.0011,
+                "top_token": "Both"
+            },
+            {
+                "layer": 25,
+                "p_pos": 0.0179,
+                "p_neg": 0.0019,
+                "top_token": "Both"
+            },
+            {
+                "layer": 26,
+                "p_pos": 0.0095,
+                "p_neg": 0.0054,
+                "top_token": "neutral"
+            },
+            {
+                "layer": 27,
+                "p_pos": 0.6094,
+                "p_neg": 0.0104,
+                "top_token": "pos"
+            },
+            {
+                "layer": 28,
+                "p_pos": 0.7617,
+                "p_neg": 0.0518,
+                "top_token": "pos"
+            }
+        ]
+    },
+    "ダメかと思ってたけど、意外といいんじゃない？次も頑張ってね": {
+        "ground_truth": "pos",
+        "pred": "pos",
+        "is_correct": true,
+        "logit_lens": [
+            {
+                "layer": 0,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "\n"
+            },
+            {
+                "layer": 1,
+                "p_pos": 0.0005,
+                "p_neg": 0.0,
+                "top_token": "<<<<<<<"
+            },
+            {
+                "layer": 2,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<<<<<<<"
+            },
+            {
+                "layer": 3,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<<<<<<<"
+            },
+            {
+                "layer": 4,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 5,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 6,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 7,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 8,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 9,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 10,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 11,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 12,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 13,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 14,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 15,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 16,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "None"
+            },
+            {
+                "layer": 17,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": " Subject"
+            },
+            {
+                "layer": 18,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<|endoftext|>"
+            },
+            {
+                "layer": 19,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 20,
+                "p_pos": 0.0001,
+                "p_neg": 0.0,
+                "top_token": "Yes"
+            },
+            {
+                "layer": 21,
+                "p_pos": 0.0001,
+                "p_neg": 0.0,
+                "top_token": " ```"
+            },
+            {
+                "layer": 22,
+                "p_pos": 0.0002,
+                "p_neg": 0.0,
+                "top_token": " \""
+            },
+            {
+                "layer": 23,
+                "p_pos": 0.0009,
+                "p_neg": 0.0,
+                "top_token": "**"
+            },
+            {
+                "layer": 24,
+                "p_pos": 0.009,
+                "p_neg": 0.0001,
+                "top_token": " \""
+            },
+            {
+                "layer": 25,
+                "p_pos": 0.0674,
+                "p_neg": 0.0003,
+                "top_token": "「"
+            },
+            {
+                "layer": 26,
+                "p_pos": 0.0349,
+                "p_neg": 0.0013,
+                "top_token": "positive"
+            },
+            {
+                "layer": 27,
+                "p_pos": 0.8125,
+                "p_neg": 0.0007,
+                "top_token": "pos"
+            },
+            {
+                "layer": 28,
+                "p_pos": 0.957,
+                "p_neg": 0.0015,
+                "top_token": "pos"
+            }
+        ]
+    },
+    "さすがにそれはやばすぎる...ちょっとえぐいよ、それは": {
+        "ground_truth": "neg",
+        "pred": "neg",
+        "is_correct": true,
+        "logit_lens": [
+            {
+                "layer": 0,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "\n"
+            },
+            {
+                "layer": 1,
+                "p_pos": 0.0003,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 2,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<<<<<<<"
+            },
+            {
+                "layer": 3,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 4,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 5,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 6,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 7,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 8,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 9,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 10,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 11,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 12,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 13,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "Ass"
+            },
+            {
+                "layer": 14,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 15,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "s"
+            },
+            {
+                "layer": 16,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "None"
+            },
+            {
+                "layer": 17,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": " Subject"
+            },
+            {
+                "layer": 18,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<|endoftext|>"
+            },
+            {
+                "layer": 19,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "<|endoftext|>"
+            },
+            {
+                "layer": 20,
+                "p_pos": 0.0,
+                "p_neg": 0.0,
+                "top_token": "ال"
+            },
+            {
+                "layer": 21,
+                "p_pos": 0.0,
+                "p_neg": 0.0002,
+                "top_token": "```"
+            },
+            {
+                "layer": 22,
+                "p_pos": 0.0,
+                "p_neg": 0.0002,
+                "top_token": " ```"
+            },
+            {
+                "layer": 23,
+                "p_pos": 0.0,
+                "p_neg": 0.0014,
+                "top_token": "['"
+            },
+            {
+                "layer": 24,
+                "p_pos": 0.0,
+                "p_neg": 0.5508,
+                "top_token": "neg"
+            },
+            {
+                "layer": 25,
+                "p_pos": 0.0002,
+                "p_neg": 0.5664,
+                "top_token": "neg"
+            },
+            {
+                "layer": 26,
+                "p_pos": 0.0007,
+                "p_neg": 0.3418,
+                "top_token": "neg"
+            },
+            {
+                "layer": 27,
+                "p_pos": 0.0264,
+                "p_neg": 0.7227,
+                "top_token": "neg"
+            },
+            {
+                "layer": 28,
+                "p_pos": 0.009,
+                "p_neg": 0.9141,
+                "top_token": "neg"
+            }
+        ]
+    }
+}

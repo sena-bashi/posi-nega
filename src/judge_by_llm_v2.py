@@ -25,6 +25,7 @@ def polarity_classifier_by_llm(post) -> str:
     generated_ids = model.generate(
         **model_inputs,
         max_new_tokens=10,
+        do_sample=False
     )
     generated_ids = [
         output_ids[len(input_ids):] for input_ids, output_ids in zip(model_inputs.input_ids, generated_ids)
