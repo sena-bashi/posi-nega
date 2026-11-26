@@ -2,3 +2,5 @@ janome
 transformers
 torch
 accelerate
+scikit-learn
+matplotlib

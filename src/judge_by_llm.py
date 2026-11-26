@@ -44,5 +44,5 @@ if __name__ == "__main__":
         label = polarity_classifier_by_llm(post)
         result[post] = label
 
-    with open("output/result_by_llm2.json", "w", encoding="utf-8") as f:
+    with open("output/result_by_llm.json", "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=4)
